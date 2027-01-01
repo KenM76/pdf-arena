@@ -1,6 +1,6 @@
 // Generado por medir/interactividad.py web: no editar a mano.
 window.ARENA_INTERACTIVIDAD = {
- "generado": "2027-01-01",
+ "generado": "2027-01-02",
  "maquina": "Apple M1 Pro, 32 GB",
  "repo": "https://github.com/devruso-php-caca/pdf-arena",
  "lista": "https://github.com/devruso-php-caca/pdf-arena/blob/main/medir/internet_lista.json",
@@ -442,7 +442,7 @@ window.ARENA_INTERACTIVIDAD = {
   },
   {
    "id": "pugarte7pdf",
-   "nombre": "pugarte7PDF 1.0.2",
+   "nombre": "pugarte7PDF 1.0.3",
    "nota": "motor en Go puro, derivado de goPDF",
    "autor": "pugarte7",
    "emoji": null
@@ -3160,20 +3160,20 @@ window.ARENA_INTERACTIVIDAD = {
    "dibujo": {}
   },
   "pugarte7pdf": {
-   "inter": 0.9894,
+   "inter": 0.9962,
    "ms": {
-    "pasar": 1.99,
-    "abrir": 3.58,
-    "ampliar": 6.54,
-    "scroll": 2.18,
-    "salto": 3.25,
-    "zoom": 13.45,
-    "gigante": 463.08
+    "pasar": 1.94,
+    "abrir": 3.67,
+    "ampliar": 6.53,
+    "scroll": 2.46,
+    "salto": 3.23,
+    "zoom": 13.63,
+    "gigante": 459.25
    },
    "p90": {
-    "pasar": 5.17,
-    "abrir": 9.11,
-    "ampliar": 22.11
+    "pasar": 4.91,
+    "abrir": 8.38,
+    "ampliar": 21.22
    },
    "malas": {
     "pasar": [
@@ -3190,16 +3190,16 @@ window.ARENA_INTERACTIVIDAD = {
     ]
    },
    "notas": {
-    "pasar": 0.9963,
+    "pasar": 0.9962,
     "abrir": 1.0,
-    "ampliar": 0.9613,
+    "ampliar": 0.9888,
     "scroll": 1.0,
     "salto": 1.0,
     "zoom": 1.0,
     "gigante": 1.0
    },
-   "abrir": 1.47,
-   "zoom1000": 3.25,
+   "abrir": 1.15,
+   "zoom1000": 3.23,
    "estados": {
     "scroll": "ok",
     "zoom": "ok",

@@ -232,13 +232,13 @@ window.ARENA_PARIENTES = {
     "de": "gopdf",
     "tipo": "deriva",
     "que": "casi todo el motor, el de la versión 0.1.10",
-    "prueba": "https://github.com/pugarte7/pugarte7PDF/blob/v1.0.2/NOTICE"
+    "prueba": "https://github.com/pugarte7/pugarte7PDF/blob/v1.0.3/NOTICE"
    },
    {
     "de": "nova",
     "tipo": "piezas",
     "que": "la cuenta que deshace una tras otra las dos matrices de un sombreado",
-    "prueba": "https://github.com/pugarte7/pugarte7PDF/blob/v1.0.2/NOTICE"
+    "prueba": "https://github.com/pugarte7/pugarte7PDF/blob/v1.0.3/NOTICE"
    }
   ],
   "tizona": [
