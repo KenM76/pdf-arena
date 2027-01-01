@@ -110,7 +110,7 @@ GOPDF_TAG = 'v0.1.12'
 # Etiqueta de Vitela que se compila (ver compilar); su orden cmd/arena ya es el adaptador.
 VITELA_TAG = 'v0.6.0'
 # Etiqueta de pugarte7PDF que se compila (ver compilar); su orden cmd/pugarte7pdf ya es el adaptador.
-PUGARTE7PDF_TAG = 'v1.0.2'
+PUGARTE7PDF_TAG = 'v1.0.3'
 # Etiqueta de Legio que se compila (ver compilar), commit ea4e3f5; su binario `legio` ya es el adaptador.
 LEGIO_TAG = 'v0.2.1'
 # Etiqueta de reader-core que se compila (ver compilar), commit 53d4a89.
